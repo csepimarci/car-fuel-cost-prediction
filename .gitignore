@@ -1,0 +1,8 @@
+# the notebook downloads the EPA data here on first run
+data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
